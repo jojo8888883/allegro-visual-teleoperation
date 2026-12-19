@@ -1,0 +1,6 @@
+# Hand 0, synthesized V4 response frames in deliberately shuffled order.
+# Raw arbitration ID in hex, then eight payload bytes (low byte first).
+08c 00 04 00 08 00 0c 00 10
+080 00 00 00 01 00 ff ff ff
+088 00 00 00 10 00 10 00 00
+084 00 00 00 02 00 03 00 04
