@@ -1,0 +1,7 @@
+--- a/myAllegroHand.cpp
++++ b/myAllegroHand.cpp
+@@ -17,3 +17,3 @@
+ // SET CORRECT HAND PARAMETER HERE BEFORE RUNNING THIS PROGRAM.
+-const bool	RIGHT_HAND = false;
++const bool	RIGHT_HAND = true;
+ const int	HAND_VERSION = 4;
